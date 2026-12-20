@@ -60,7 +60,7 @@ git clone https://github.com/TejaswiAllam010/AI-Placement-Mock-Interviewer.git
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd cd AI-Placement-Mock-Interviewer
+cd AI-Placement-Mock-Interviewer
 ```
 
 ### 3. Create a Virtual Environment
