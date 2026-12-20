@@ -54,13 +54,13 @@ AI_Placement_Mock_Interviewer/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AI_Placement_Mock_Interviewer.git
+git clone https://github.com/TejaswiAllam010/AI-Placement-Mock-Interviewer.git
 ```
 
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd AI_Placement_Mock_Interviewer
+cd cd AI-Placement-Mock-Interviewer
 ```
 
 ### 3. Create a Virtual Environment
@@ -128,4 +128,4 @@ B.Tech – Artificial Intelligence and Machine Learning
 
 ## 🏆 Program
 
-Developed as an individual project for **GitHub IGNITE 11.0**.
+Independently designed and developed an AI-powered placement interview preparation platform using Generative AI.
